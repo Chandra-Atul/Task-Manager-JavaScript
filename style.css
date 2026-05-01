@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  background: blueviolet;
+}
+
+.container {
+  width: 300px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+input {
+  padding: 8px;
+  width: 70%;
+}
+
+button {
+  padding: 8px;
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+  padding: 10px;
+  background: white;
+  margin-top: 5px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: white;
+  background-color: green;
+}
